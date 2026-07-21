@@ -1,0 +1,2 @@
+To Create dags,logs and plugins folder Writing in cmd:
+mkdir dags,logs,plugins
